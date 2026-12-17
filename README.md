@@ -35,7 +35,7 @@ What this repository publishes is the page and its aggregates. No customer name,
 
 ## Source
 
-The order table is the widely used Superstore sample dataset, with fictional customers and products. The workbook carries no licence statement and no provenance note, so nothing here is presented as a real retailer's result.
+The order table is the widely used Superstore sample dataset, with fictional customers and products. What is her own work is everything after the raw file: her workbook holds the orders and returns tables, and her SQL file builds the cleaned tables and the queries behind this dashboard's figures. The raw file carries no licence statement, so nothing here is presented as a real retailer's result.
 
 **Note on overlap:** this workbook and the Power BI profitability report in the same portfolio use the same Superstore order table. They ask different questions, one about products and margin, this one about customers, frequency and discount, but the totals are identical. If both are published, say so plainly rather than letting a reader discover it.
 
